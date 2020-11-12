@@ -8,6 +8,6 @@
 
 5. Inside Sealed church Entry: Three Combat Encounters; One melee, then Two melee one ranged, last One heavy introduced.
 
-6. Confession booth area: Zero Encounters; Hallway with booths and stained glass.
+6. Confession booth area: Zero Encounters; Hallway with booths and stained glass (Cools the player down).
 
 7. Stained Glass Prayer Hall: Four Encounters; all four types used.
