@@ -29,3 +29,6 @@ Short Hallway: 18
 Small room: 24 x 24
 Long Hallway: 40
 Big room:48 x 48
+
+Youtube Walkthrough
+[![YoutubeThumbnail](https://yt-embed.herokuapp.com/embed?v=1ZYmXB1Sai0)](https://www.youtube.com/watch?v=1ZYmXB1Sai0)
