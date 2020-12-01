@@ -7,8 +7,8 @@ Biggest doorways 9
 Standard cover: 4 height, 3 length
 Not Standard cover: 4 height, 5 length
 
-Standard jump: 3.5 
-What we use: 3
+Standard jump: 2.5 
+What we use: 2
 
 Standard forward jump: 6
 Difficult to clear with walk: 10
