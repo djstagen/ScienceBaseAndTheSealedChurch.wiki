@@ -6,3 +6,4 @@ Welcome to The Sealed Church Process Journal
 
 [Enemies](https://github.com/djstagen/ScienceBaseAndTheSealedChurch/wiki/Enemies)
 
+[Metrics](https://github.com/djstagen/ScienceBaseAndTheSealedChurch/wiki/Metrics)
