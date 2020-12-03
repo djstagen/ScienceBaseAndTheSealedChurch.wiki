@@ -1,10 +1,17 @@
 Player is 2 x 2 x 3.5
+
 Narrowest path 3
+
 Normal path 8
+
 Doorways 4 
+
 Big doorways 6
+
 Biggest doorways 9
+
 Standard cover: 4 height, 3 length
+
 Not Standard cover: 4 height, 5 length
 
 Standard jump: 2.5 
