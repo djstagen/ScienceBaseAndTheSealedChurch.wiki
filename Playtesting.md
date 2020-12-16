@@ -5,4 +5,11 @@ Players tested out the greybox of the level. This greybox was outfitted with ene
 ![](https://djstagen.weebly.com/uploads/1/2/7/3/127347012/additional-feedback_orig.jpg)
 
 ## Notes from Playtests
-Some pickups felt like they were not a reward at all and did not give the player any satisfaction to grab. Many players took a while to get passed the beginning door. Part of this was due to the fact that the door does not yet look like a door. There is no indication at all that it can be opened. Players would have trouble making it through the level as they would run out of ammo, or be very low on health near the middle of the level. 
+* Some pickups felt like they were not a reward at all and did not give the player any satisfaction to grab 
+* Many players took a while to get passed the beginning door
+* Players would have trouble making it through the level as they would run out of ammo, or be very low on health near the middle of the level
+
+### Going forward
+* Pickups will be shifted around making them feel more like a reward
+* Doors will resemble doors
+* More drops in strategic locations will be placed. 
