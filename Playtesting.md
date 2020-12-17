@@ -13,3 +13,7 @@ Players tested out the greybox of the level. This greybox was outfitted with ene
 * Pickups will be shifted around making them feel more like a reward
 * Doors will resemble doors
 * More drops in strategic locations will be placed. 
+
+# Playtests Results 12/17:
+![](https://djstagen.weebly.com/uploads/1/2/7/3/127347012/playtestavg2_orig.jpg)
+![](https://djstagen.weebly.com/uploads/1/2/7/3/127347012/additional2_orig.jpg)
