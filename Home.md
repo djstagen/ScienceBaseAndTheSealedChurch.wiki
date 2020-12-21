@@ -10,9 +10,9 @@ Welcome to The Sealed Church Process Journal
 
 [Greybox](https://github.com/djstagen/ScienceBaseAndTheSealedChurch/wiki/Greybox)
 
-[Lighting and Textures](https://github.com/djstagen/ScienceBaseAndTheSealedChurch/wiki/Lightings-and-Textures)
-
 [Gameplay](https://github.com/djstagen/ScienceBaseAndTheSealedChurch/wiki/Gameplay)
+
+[Lighting and Textures](https://github.com/djstagen/ScienceBaseAndTheSealedChurch/wiki/Lightings-and-Textures)
 
 [Playtesting](https://github.com/djstagen/ScienceBaseAndTheSealedChurch/wiki/Playtesting)
 
